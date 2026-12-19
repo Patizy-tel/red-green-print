@@ -46,3 +46,7 @@ Idea: "Every parcel lookup hits the database, so add Redis."
 Outcome: do not add Redis. Lookups took 3 ms and were already cached. The slow part was search, at 840 ms, and it had no index. The red team also found that the existing cache could show an old status for up to 30 seconds.
 
 (This is a made-up test project.)
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).

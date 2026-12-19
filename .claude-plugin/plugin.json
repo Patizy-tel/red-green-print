@@ -3,5 +3,7 @@
   "description": "A green team argues for an idea, a red team argues against it, the facts are checked, and you get one short page with the best outcome.",
   "version": "1.0.0",
   "author": { "name": "Patizy-tel" },
+  "license": "MIT",
+  "repository": "https://github.com/Patizy-tel/red-green-print",
   "keywords": ["decision", "debate", "red-team", "design-review", "planning"]
 }
