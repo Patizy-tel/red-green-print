@@ -2,6 +2,8 @@
 
 A Claude Code plugin for decisions. One agent argues for your idea, a second agent argues against it, the facts are checked in your own code, and you get one short page with the best outcome.
 
+![A finished result page: the outcome first, then what changed, what each team was right about, what is still open, and the next steps](docs/example.png)
+
 ## Install
 
 In Claude Code:
@@ -12,6 +14,15 @@ In Claude Code:
 ```
 
 Restart Claude Code if the skill does not appear straight away.
+
+### Update
+
+In a terminal, then restart Claude Code:
+
+```
+claude plugin marketplace update patizy-tel
+claude plugin update red-green-print@patizy-tel
+```
 
 ## Use
 
@@ -25,11 +36,17 @@ or call it by name:
 
 ## What happens
 
-1. Claude reads the code, numbers or documents that matter and writes a short facts page.
-2. A green team and a red team, two separate agents, answer without seeing each other.
+1. Claude reads the code, numbers or documents that matter and saves a short facts page.
+2. A green team and a red team, two separate agents that can only read files, answer without seeing each other.
 3. Claude checks in the source every fact the outcome rests on.
 4. Both teams see the other side and may each name one change that makes the result better.
 5. You get one printable page in `red-green-print/` in your project. It stays on your computer unless you ask to put it online.
+
+The pages can quote your code and numbers. If you do not want them in your repository, add this line to `.gitignore`:
+
+```
+red-green-print/
+```
 
 If you say you are in a hurry, it runs one round with shorter answers.
 
@@ -37,7 +54,7 @@ If you say you are in a hurry, it runs one round with shorter answers.
 
 Use it before something costly or hard to undo: a new feature, an architecture change, a price, a migration, a launch. For a small question Claude answers directly.
 
-It runs up to four extra agents, so it uses more tokens than a normal answer.
+It runs two extra agents over two rounds, so it uses more tokens than a normal answer.
 
 ## Example
 
