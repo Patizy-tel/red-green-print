@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{IDEA_SHORT}} | red-green-print</title>
+<style>
+  :root { --ink:#1b211d; --soft:#58635c; --line:#dfe4e0; --green:#1c6b45; --red:#b0352c; }
+  * { box-sizing: border-box; }
+  body { margin: 0 auto; max-width: 760px; padding: 32px 24px; font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: #fff; }
+  h1 { font-size: 24px; line-height: 1.25; margin: 0 0 4px; }
+  h2 { font-size: 14px; margin: 0 0 6px; }
+  p { margin: 0; } ul, ol { margin: 0; padding-left: 20px; } li { margin: 3px 0; }
+  .meta { color: var(--soft); font-size: 13px; }
+  .outcome { margin: 20px 0; padding: 16px 18px; border-radius: 12px; background: #f2f5f3; font-size: 17px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .green, .red { border-top: 4px solid; padding-top: 10px; } .green { border-color: var(--green); } .red { border-color: var(--red); }
+  .green h2 { color: var(--green); } .red h2 { color: var(--red); }
+  section { margin-top: 20px; } footer { margin-top: 24px; padding-top: 10px; border-top: 1px solid var(--line); }
+  @media (max-width: 560px) { .two { grid-template-columns: 1fr; } }
+  @media print { @page { size: A4; margin: 14mm; } body { padding: 0; max-width: none; font-size: 11.5pt; } .outcome { border: 1px solid var(--line); } }
+</style>
+</head>
+<body>
+<h1>{{IDEA}}</h1>
+<p class="meta">{{DATE}}</p>
+<div class="outcome"><h2>Outcome</h2><p>{{OUTCOME}}</p></div>
+<section><h2>What changed because of the debate</h2><ul><li>{{CHANGED}}</li></ul></section>
+<section class="two">
+  <div class="green"><h2>Green was right about</h2><ul><li>{{GREEN}}</li></ul></div>
+  <div class="red"><h2>Red was right about</h2><ul><li>{{RED}}</li></ul></div>
+</section>
+<section><h2>Still open</h2><ul><li>{{OPEN}}</li></ul></section>
+<section><h2>Next steps</h2><ol><li>{{NEXT}}</li></ol></section>
+<footer class="meta">{{TEAMS}}</footer>
+</body>
+</html>

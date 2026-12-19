@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "patizy-tel",
+  "description": "Claude Code tools by Patizy-tel",
+  "owner": { "name": "Patizy-tel" },
+  "plugins": [
+    {
+      "name": "red-green-print",
+      "description": "Green team for, red team against, one short result page.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
