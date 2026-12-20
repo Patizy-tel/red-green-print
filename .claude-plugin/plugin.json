@@ -1,7 +1,7 @@
 {
   "name": "red-green-print",
-  "description": "A green team argues for an idea, a red team argues against it, the facts are checked, and you get one short page with the best outcome.",
-  "version": "1.1.0",
+  "description": "A green team argues for an idea, a red team argues against it, the facts are checked, and you get one short result in the chat.",
+  "version": "1.2.0",
   "author": { "name": "Patizy-tel" },
   "license": "MIT",
   "repository": "https://github.com/Patizy-tel/red-green-print",

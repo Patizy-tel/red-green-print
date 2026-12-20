@@ -6,7 +6,7 @@
   "plugins": [
     {
       "name": "red-green-print",
-      "description": "Green team for, red team against, one short result page.",
+      "description": "Green team for, red team against, one short result in the chat.",
       "source": "./",
       "category": "productivity"
     }
