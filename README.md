@@ -2,7 +2,7 @@
 
 A Claude Code plugin for decisions. One agent argues for your idea, a second agent argues against it, the facts are checked in your own code, and you get one short result in the chat with the best outcome.
 
-![A finished result, here as a page: the outcome first, then what changed, what each team was right about, what is still open, and the next steps](docs/example.png)
+![A finished result, here as a page: the outcome first, then what changed, what each team was right about, what is still open, and the next steps (made with an earlier version)](docs/example.png)
 
 ## Install
 
@@ -36,11 +36,11 @@ or call it by name:
 
 ## What happens
 
-1. Claude reads the code, numbers or documents that matter and saves a short facts page, which says what it checked and what it did not.
+1. Claude reads the code, numbers or documents that matter and saves a short facts page: your goal, what it checked, what it did not, and which earlier decisions could be reopened. If it cannot tell what you want to gain, it asks you that one question first.
 2. A green team and a red team, two separate agents that can only read files, answer without seeing each other.
 3. Claude checks in the source every fact the outcome rests on.
 4. Both teams see the other side and may each name one change that makes the result better.
-5. You get the result in the chat. Ask for a page if you want one to print or share: it is saved in `red-green-print/` in your project, and stays on your computer unless you ask to put it online.
+5. You get the result in the chat, ending with a number and a date to check that it worked. Tell Claude what you decided and it adds that to the facts page. Ask for a page if you want one to print or share: it is saved in `red-green-print/` in your project, and stays on your computer unless you ask to put it online.
 
 The facts page, and the result page if you ask for one, can quote your code and numbers. If you do not want them in your repository, add this line to `.gitignore`:
 
