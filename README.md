@@ -36,11 +36,11 @@ or call it by name:
 
 ## What happens
 
-1. Claude reads the code, numbers or documents that matter and saves a short facts page: your goal, what it checked, what it did not, and which earlier decisions could be reopened. If it cannot tell what you want to gain, it asks you that one question first.
+1. Claude reads the code, numbers or documents that matter and saves a short facts page: your goal, what it checked, the key lines of code, what it did not check, and which earlier decisions could be reopened. If it cannot tell what you want to gain, it asks you that one question first.
 2. A green team and a red team, two separate agents that can only read files, answer without seeing each other.
 3. Claude checks in the source every fact the outcome rests on.
-4. Both teams see the other side and may each name one change that makes the result better.
-5. You get the result in the chat, ending with a number and a date to check that it worked. Tell Claude what you decided and it adds that to the facts page. Ask for a page if you want one to print or share: it is saved in `red-green-print/` in your project, and stays on your computer unless you ask to put it online.
+4. Both teams see the other side, say what happens if the plan forgets a case, and may each name one change that makes the result better. If that changes what will be built, one team takes a last look.
+5. You get the result in the chat. If people are losing something today, that comes first. It ends with a number and a date to check that it worked. Tell Claude what you decided and it adds that to the facts page. Ask for a page if you want one to print or share: it is saved in `red-green-print/` in your project, and stays on your computer unless you ask to put it online.
 
 The facts page, and the result page if you ask for one, can quote your code and numbers. If you do not want them in your repository, add this line to `.gitignore`:
 
@@ -52,9 +52,9 @@ If you say you are in a hurry, it runs one round with shorter answers.
 
 ## When to use it
 
-Use it before something costly or hard to undo: a new feature, an architecture change, a price, a migration, a launch. For a small question Claude answers directly.
+Use it before something costly or hard to undo: a new feature, an architecture change, a price, a migration, a launch. Claude should also run it, unasked, before it asks you to approve a plan that deletes data, changes who can see or do something, or touches code that several features share. For a small question Claude answers directly.
 
-It runs two extra agents over two rounds, so it uses more tokens than a normal answer.
+It runs two extra agents over two rounds, and sometimes a short last look, so it uses more tokens than a normal answer.
 
 ## Example
 
